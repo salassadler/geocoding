@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.local
+
+# Dataset files downloaded by the seed script — do not commit raw data
+backend/src/scripts/US.txt
+backend/src/scripts/uszips.csv
+backend/src/scripts/*.zip
